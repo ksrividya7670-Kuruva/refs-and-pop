@@ -1,0 +1,36 @@
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+h1, h2 {
+  text-decoration: underline;
+}
+
+.form-section {
+  border: 1px solid black;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+form input, form textarea, form select, form button {
+  margin-bottom: 10px;
+  padding: 5px;
+  font-size: 16px;
+}
+
+.post-card {
+  border: 2px dashed gray;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.author-info {
+  font-style: italic;
+  margin-top: 10px;
+}
